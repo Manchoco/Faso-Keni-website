@@ -1,5 +1,10 @@
 # Journal des changements
 
+## 1.1.0 — 1er décembre 2026
+- Fils 3D torsadés à trois brins avec halo lumineux
+- Étoffe de fond à motifs kente (rayures, losanges, zigzags)
+- Déploiement automatique Vercel depuis le dépôt Faso-Keni-website
+
 ## 1.0.0 — 1er décembre 2026
 Première mise en ligne sur https://faso-keni.vercel.app
 
