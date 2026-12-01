@@ -34,6 +34,8 @@ function Threads({ segments }: { segments: number }) {
               uReveal: { value: 0 },
               uDim: { value: 0 },
               uAlpha: { value: 1 },
+              uWidthMul: { value: 1 },
+              uHalo: { value: 0 },
               uColor: { value: new THREE.Color(c) },
             },
           }),
@@ -41,7 +43,19 @@ function Threads({ segments }: { segments: number }) {
     [],
   );
 
-  useEffect(() => () => { geometry.dispose(); materials.forEach((m) => m.dispose()); }, [geometry, materials]);
+  // Halo : même fil, trois fois plus large, en mélange additif. Les uniformes animés sont partagés.
+  const halos = useMemo(
+    () =>
+      materials.map((m) => {
+        const h = m.clone();
+        h.uniforms = { ...m.uniforms, uWidthMul: { value: 3.2 }, uHalo: { value: 1 } };
+        h.blending = THREE.AdditiveBlending;
+        return h;
+      }),
+    [materials],
+  );
+
+  useEffect(() => () => { geometry.dispose(); materials.forEach((m) => m.dispose()); halos.forEach((m) => m.dispose()); }, [geometry, materials, halos]);
 
   const start = useRef<number | null>(null);
 
@@ -76,8 +90,11 @@ function Threads({ segments }: { segments: number }) {
 
   return (
     <group ref={group}>
+      {halos.map((m, i) => (
+        <mesh key={`h${i}`} geometry={geometry} material={m} renderOrder={2} frustumCulled={false} />
+      ))}
       {materials.map((m, i) => (
-        <mesh key={i} geometry={geometry} material={m} renderOrder={2 + i} frustumCulled={false} />
+        <mesh key={i} geometry={geometry} material={m} renderOrder={3 + i} frustumCulled={false} />
       ))}
     </group>
   );
