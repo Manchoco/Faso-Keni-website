@@ -3,10 +3,10 @@
 ## 1.1.0 — 1er décembre 2026
 - Fils 3D torsadés à trois brins avec halo lumineux
 - Étoffe de fond à motifs kente (rayures, losanges, zigzags)
-- Déploiement automatique Vercel depuis le dépôt Faso-Keni-website
+- Site déplacé sur le projet Vercel faso-keni-website (https://faso-keni-website.vercel.app), avec déploiement automatique depuis GitHub
 
 ## 1.0.0 — 1er décembre 2026
-Première mise en ligne sur https://faso-keni.vercel.app
+Première mise en ligne sur https://faso-keni-website.vercel.app
 
 - Accueil immersif « Le Tissage » (scène 3D Three.js, repli SVG, mouvement réduit respecté)
 - Chapitres : dignité des jeunes filles, rôle des femmes, culture & patrimoine (Blakpa Festival 2026)

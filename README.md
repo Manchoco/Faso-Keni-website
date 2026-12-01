@@ -39,9 +39,9 @@ Créer un hachage de mot de passe admin : `npm run hash-password -- "MotDePasseL
 - Textes en HTML (référencement), lien d'évitement, focus visibles, champs de 16 px sur mobile
 
 ## Mise en production et retour arrière
-- Production : https://faso-keni.vercel.app (projet Vercel `faso-keni`, région fra1 ; base Neon `faso-keni`, eu-central-1)
+- Production : https://faso-keni-website.vercel.app (projet Vercel `faso-keni-website`, région fra1 ; base Neon `faso-keni`, eu-central-1)
 - Variables Vercel : `DATABASE_URL`, `SESSION_SECRET`, `IP_HASH_SECRET`, `BLOB_READ_WRITE_TOKEN`, `NEXT_PUBLIC_SITE_URL`
-- **Retour arrière du code** : Vercel → projet faso-keni → Deployments → déploiement précédent → « Instant Rollback » (immédiat, sans reconstruction).
+- **Retour arrière du code** : Vercel → projet faso-keni-website → Deployments → déploiement précédent → « Instant Rollback » (immédiat, sans reconstruction).
 - **Retour arrière des données** : les migrations sont uniquement additives (`CREATE … IF NOT EXISTS`) ; en cas de problème, Neon permet une restauration à un instant donné (6 h d'historique).
 - **Secret compromis** : régénérer `SESSION_SECRET` dans Vercel puis redéployer déconnecte toutes les sessions admin.
 - Le dépôt doit rester au format Git SHA-1 : Vercel ne sait pas cloner un dépôt SHA-256.

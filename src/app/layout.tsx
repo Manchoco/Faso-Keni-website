@@ -6,7 +6,7 @@ import "./globals.css";
 const display = Gloock({ subsets: ["latin"], weight: "400", variable: "--font-display", display: "swap" });
 const sans = Jost({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
 
-const url = process.env.NEXT_PUBLIC_SITE_URL || "https://faso-keni.vercel.app";
+const url = process.env.NEXT_PUBLIC_SITE_URL || "https://faso-keni-website.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(url),
