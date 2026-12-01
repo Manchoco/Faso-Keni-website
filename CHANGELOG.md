@@ -6,7 +6,7 @@
 - Site déplacé sur le projet Vercel faso-keni-website (https://faso-keni-website.vercel.app), avec déploiement automatique depuis GitHub
 
 ## 1.0.0 — 1er décembre 2026
-Première mise en ligne sur https://faso-keni-website.vercel.app
+Première mise en ligne (sur l’ancien projet Vercel faso-keni, https://faso-keni.vercel.app)
 
 - Accueil immersif « Le Tissage » (scène 3D Three.js, repli SVG, mouvement réduit respecté)
 - Chapitres : dignité des jeunes filles, rôle des femmes, culture & patrimoine (Blakpa Festival 2026)
